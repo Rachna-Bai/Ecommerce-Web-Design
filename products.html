@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <title>E-commerce-Products</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div id="header-content">
+            <div class="logo">
+                <img src="logo-colored.png" alt="">
+            </div>
+
+            <form action="" id="search-form">
+                <input type="text" class="input-left" name="name" placeholder="Search">
+                <select id="category" class="input-middle" name="category">
+                    <option value="">All Categories</option>
+                    <option value="technology">Technology</option>
+                    <option value="education">Education</option>
+                    <option value="health">Health</option>
+                    <option value="business">Business</option>
+                </select>
+                <button class="btn-group">Search</button>
+            </form>
+
+            <div class="actions">
+                <div class="icon profile">
+                    <i class="fa-duotone fa-solid fa-user"></i>
+                    <p>Profile</p>
+                </div>
+                <div class="icon Message">
+                    <i class="fa-solid fa-message"></i>
+                    <p>Message</p>
+                </div>
+                <div class="icon profile">
+                    <i class="fa-sharp fa-solid fa-heart"></i>
+                    <p>Order</p>
+                </div>
+                <div class="icon profile">
+                    <i class="fa-solid fa-cart-arrow-down"></i>
+                    <p>My Cart</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- products -->
+    <div class="prod-container" id="products">
+
+    </div>
+
+    <!-- Pagination -->
+    <section id="pagination" class="m-p">
+        <button class="page-btn">
+            <i class="fa-solid fa-angle-left"></i>
+        </button>
+
+        <button class="page-btn active">1</button>
+        <button class="page-btn">2</button>
+        <button class="page-btn">3</button>
+        <button class="page-btn">4</button>
+
+        <button class="page-btn">
+            <i class="fa-solid fa-angle-right"></i>
+        </button>
+    </section>
+
+    <!-- Newsletter -->
+    <section id="newsletter">
+        <h3>Subscribe on our newsletter</h3>
+        <h4>Get daily news on upcoming offers from many suppliers all over the world</h4>
+        <form action="">
+            <div class="input-wrapper">
+            <i class="fa-solid fa-envelope"></i>
+            <input type="text" name="email" placeholder="Email">
+            </div>
+            <button class="btn-group">Subscribe</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <!-- column 1 -->
+            <div class="logo-col column">
+                <img src="logo-colored.png" alt="">
+                <p>Best information about the company <br>gies here but now lorem ipsum is</p>
+                <div class="social-icons">
+                    <i class="fa-brands fa-facebook-f"></i>
+                    <i class="fa-brands fa-twitter"></i>
+                    <i class="fa-brands fa-linkedin-in"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-youtube"></i>
+                </div>
+            </div>
+
+            <!-- column 2 -->
+            <div class="about-col column">
+                <h3>About</h3>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Find Store</a></li>
+                <li><a href="#">Categories</a></li>
+                <li><a href="#">Blogs</a></li>
+            </div>
+
+            <!-- column 3 -->
+            <div class="patnership-col column">
+                <h3>Patnership</h3>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Find Store</a></li>
+                <li><a href="#">Categories</a></li>
+                <li><a href="#">Blogs</a></li>
+            </div>
+
+            <!-- column 4 -->
+            <div class="info-col column">
+                <h3>Information</h3>
+                <li><a href="#">Help Center</a></li>
+                <li><a href="#">Money Refund</a></li>
+                <li><a href="#">Shipping</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </div>
+
+            <!-- column 4 -->
+            <div class="user-col column">
+                <h3>For Users</h3>
+                <li><a href="#">Login</a></li>
+                <li><a href="#">Register</a></li>
+                <li><a href="#">Settings</a></li>
+                <li><a href="#">My Orders</a></li>
+            </div>
+
+            <!-- column 5 -->
+            <div class="get-col column">
+                <h3>Get App</h3>
+                <img src="images/app-store.png" alt="">
+                <img src="images/google-play.png" alt="">
+            </div>
+        </div>
+
+        <div class="copyright">
+            <p>© 2023 Ecommerce.</p>
+            <div class="nation-content">
+                <img src="images/eng-flag.png" alt="">
+                <h4>English</h4>
+                <i class="fa-solid fa-angle-up"></i>
+            </div>
+        </div>
+    </footer>
+
+    <script src="products.js"></script>
+    
+</body>
+
+</html>

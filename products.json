@@ -1,0 +1,187 @@
+[
+  {
+    "id": 1,
+    "name": "Soft Chair",
+    "price": 19,
+    "image": "images/h-item1.png",
+    "description": "Comfortable soft chair for home and office.",
+    "size": ["Small", "Medium", "Large"],
+    "reviews": [
+      {
+        "name": "Ali",
+        "rating": 5,
+        "comment": "Very comfortable and worth the price!"
+      },
+      {
+        "name": "Sara",
+        "rating": 4,
+        "comment": "Good quality, delivery was fast."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Lamp",
+    "price": 35,
+    "image": "images/h-item2.png",
+    "description": "Modern table lamp.",
+    "size": ["Small", "Medium", "Large"],
+    "reviews": [
+      {
+        "name": "Ahmed",
+        "rating": 5,
+        "comment": "Looks amazing on my desk."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Kitchen mixer",
+    "price": 100,
+    "image": "images/h-item5.png",
+    "description": "Modern Kitchen mixer.",
+    "size": ["Small", "Medium", "Large"],
+    "reviews": [
+      {
+        "name": "Ahmed",
+        "rating": 5,
+        "comment": "Looks amazing on my desk."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Blender",
+    "price": 19,
+    "image": "images/h-item6.png",
+    "description": "Modern Blender.",
+    "size": ["Small", "Medium", "Large"],
+    "reviews": [
+      {
+        "name": "Simran",
+        "rating": 5,
+        "comment": "Looks amazing on my desk."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Headphones",
+    "price": 35,
+    "image": "images/h-item11.png",
+    "description": "Modern Headphones.",
+    "size": ["Small", "Medium", "Large"],
+    "reviews": [
+      {
+        "name": "Ahmed",
+        "rating": 5,
+        "comment": "Looks amazing on my desk."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Laptops & PC",
+    "price": 340,
+    "image": "images/deal2.png",
+    "description": "Modern table lamp.",
+    "size": ["Small", "Medium", "Large"],
+    "reviews": [
+      {
+        "name": "Ahmed",
+        "rating": 5,
+        "comment": "Looks amazing on my desk."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Smartphones",
+    "price": 350,
+    "image": "images/h-item15.png",
+    "description": "Modern table lamp.",
+    "size": ["Small", "Medium", "Large"],
+    "reviews": [
+      {
+        "name": "Ahmed",
+        "rating": 5,
+        "comment": "Looks amazing on my desk."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Electric kattle",
+    "price": 35,
+    "image": "images/h-item12.png",
+    "description": "Modern table lamp.",
+    "size": ["Small", "Medium", "Large"],
+    "reviews": [
+      {
+        "name": "Ahmed",
+        "rating": 5,
+        "comment": "Looks amazing on my desk."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Home appliance",
+    "price": 35,
+    "image": "images/h-item3.png",
+    "description": "Modern Home appliance.",
+    "size": ["Small", "Medium", "Large"],
+    "reviews": [
+      {
+        "name": "Ahmed",
+        "rating": 5,
+        "comment": "Looks amazing on my desk."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Cameras",
+    "price": 35,
+    "image": "images/h-item10.png",
+    "description": "Modern Cameras.",
+    "size": ["Small", "Medium", "Large"],
+    "reviews": [
+      {
+        "name": "Ahmed",
+        "rating": 5,
+        "comment": "Looks amazing on my desk."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Kitchen dishes",
+    "price": 35,
+    "image": "images/h-item7.png",
+    "description": "Modern Kitchen dishes.",
+    "size": ["Small", "Medium", "Large"],
+    "reviews": [
+      {
+        "name": "Ahmed",
+        "rating": 5,
+        "comment": "Looks amazing on my desk."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Lamp",
+    "price": 35,
+    "image": "images/h-item2.png",
+    "description": "Modern table lamp.",
+    "size": ["Small", "Medium", "Large"],
+    "reviews": [
+      {
+        "name": "Ahmed",
+        "rating": 5,
+        "comment": "Looks amazing on my desk."
+      }
+    ]
+  }
+]

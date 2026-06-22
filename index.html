@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <title>E-commerce</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div id="header-content">
+            <div class="logo">
+                <img src="logo-colored.png" alt="">
+            </div>
+
+            <form action="" id="search-form">
+                <input type="text" class="input-left" name="name" placeholder="Search">
+                <select id="category" class="input-middle" name="category">
+                    <option value="">All Categories</option>
+                    <option value="technology">Technology</option>
+                    <option value="education">Education</option>
+                    <option value="health">Health</option>
+                    <option value="business">Business</option>
+                </select>
+                <button class="btn-group">Search</button>
+            </form>
+
+            <div class="actions">
+                <div class="icon profile">
+                    <i class="fa-duotone fa-solid fa-user"></i>
+                    <p>Profile</p>
+                </div>
+                <div class="icon Message">
+                    <i class="fa-solid fa-message"></i>
+                    <p>Message</p>
+                </div>
+                <div class="icon profile">
+                    <i class="fa-sharp fa-solid fa-heart"></i>
+                    <p>Order</p>
+                </div>
+                <div class="icon profile">
+                    <i class="fa-solid fa-cart-arrow-down"></i>
+                    <p>My Cart</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navbar -->
+    <div id="navbar">
+        <div class="content-right">
+            <div class="menu-icon"><i class="fa-solid fa-bars"></i></div>
+            <div class="nav-list">
+                <ul>
+                    <li><a href="#"></a></li>
+                    <li><a href="#">All Categories</a></li>
+                    <li><a href="#">Hot Offers</a></li>
+                    <li><a href="#">Gift Boxes</a></li>
+                    <li><a href="#">Projects</a></li>
+                    <li><a href="#">Menu Item</a></li>
+                    <li><a href="#">Help <i class="fa-solid fa-angle-down"></i></a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="content-left">
+            <div class="payment">
+                <h4>English, USD</h4>
+                <i class="fa-solid fa-angle-down"></i>
+            </div>
+            <div class="ship">
+                <h4>Ship to</h4>
+                <img src="images/flag2.png" alt="">
+                <i class="fa-solid fa-angle-down"></i>
+            </div>
+        </div>
+    </div>
+
+    <!-- Menu -->
+    <section id="main" class="m-p">
+        <div class="menu">
+            <ul>
+                <li><a href="#">Automobiles</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="#">Clothes and wear</a></li>
+                <li><a href="#">Home interiors</a></li>
+                <li><a href="#">Computer and tech</a></li>
+                <li><a href="#">Tools, equipments</a></li>
+                <li><a href="#">Sports and outdoor</a></li>
+                <li><a href="#">Animal and pets</a></li>
+                <li><a href="#">Machinery tools</a></li>
+                <li><a href="#">More category</a></li>
+            </ul>
+        </div>
+        <div class="banner">
+            <div class="text">
+                <h3>Latest trending</h3>
+                <h2>Electronic items</h2>
+                <button class="btn">Learn More</button>
+            </div>
+        </div>
+        <div class="blocks">
+            <div class="user-profile">
+                <div class="user">
+                    <img src="images/Avatar.png" alt="">
+                    <p>Hi, user <br>let’sget stated.</p>
+                </div>
+                <button class="btn-group">Join Now</button>
+                <button class="btn-group login">Log in</button>
+            </div>
+
+            <div class="box1">
+                <h5>Get US $10 off with a new supplier</h5>
+            </div>
+
+            <div class="box2">
+                <h5>Send quotes with <br>supplier preferences</h5>
+            </div>
+        </div>
+    </section>
+
+    <!-- Deals -->
+    <section id="deals" class="m-p">
+        <div class="deals-text">
+            <h2>Deals and offers</h2>
+            <p>Hygiene equipments</p>
+            <div class="countdown">
+                <div class="time-box">
+                    <span id="days">00</span>
+                    <small>Days</small>
+                </div>
+                <div class="time-box">
+                    <span id="hours">00</span>
+                    <small>Hours</small>
+                </div>
+                <div class="time-box">
+                    <span id="min">00</span>
+                    <small>Min</small>
+                </div>
+                <div class="time-box">
+                    <span id="sec">00</span>
+                    <small>Sec</small>
+                </div>
+            </div>
+        </div>
+        <div class="deals-content">
+            <div class="deal">
+                <img src="images/deal1.png" alt="">
+                <h4>Smart watches</h4>
+                <span class="discount">-25%</span>
+            </div>
+            <div class="deal">
+                <img src="images/deal2.png" alt="">
+                <h4>Laptops</h4>
+                <span class="discount">-15%</span>
+            </div>
+            <div class="deal">
+                <img src="images/deal3.png" alt="">
+                <h4>GoPro cameras</h4>
+                <span class="discount">-40%</span>
+            </div>
+            <div class="deal">
+                <img src="images/deal4.png" alt="">
+                <h4>Headphones</h4>
+                <span class="discount">-25%</span>
+            </div>
+            <div class="deal">
+                <img src="images/deal5.png" alt="">
+                <h4>Canon camreras</h4>
+                <span class="discount">-25%</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Outdoor -->
+    <section id="home-outdoor" class="m-p">
+        <div class="ht-left">
+            <h2>Home and Outdoor</h2>
+            <button class="btn">Source Now</button>
+        </div>
+        <div class="ht-right">
+            <div class="home-item">
+                <h4>Soft chairs</h4>
+                <p>From</p>
+                <p>USD 19</p>
+                <img src="images/h-item1.png" alt="">
+            </div>
+            <div class="home-item">
+                <h4>Sofa & chair</h4>
+                <p>From</p>
+                <p>USD 19</p>
+                <img src="images/h-item2.png" alt="">
+            </div>
+            <div class="home-item">
+                <h4>Kitchen dishes</h4>
+                <p>From</p>
+                <p>USD 19</p>
+                <img src="images/h-item3.png" alt="">
+            </div>
+            <div class="home-item">
+                <h4>Smart watches</h4>
+                <p>From</p>
+                <p>USD 19</p>
+                <img src="images/h-item4.png" alt="">
+            </div>
+            <div class="home-item">
+                <h4>Kitchen mixer</h4>
+                <p>From</p>
+                <p>USD 100</p>
+                <img src="images/h-item5.png" alt="">
+            </div>
+            <div class="home-item">
+                <h4>Blenders</h4>
+                <p>From</p>
+                <p>USD 39</p>
+                <img src="images/h-item6.png" alt="">
+            </div>
+            <div class="home-item">
+                <h4>Home appliance</h4>
+                <p>From</p>
+                <p>USD 19</p>
+                <img src="images/h-item7.png" alt="">
+            </div>
+            <div class="home-item">
+                <h4>Coffee maker</h4>
+                <p>From</p>
+                <p>USD 10</p>
+                <img src="images/h-item8.png" alt="">
+            </div>
+        </div>
+    </section>
+
+    <!-- elect-gagdets -->
+    <section id="elect-gagdets" class="m-p">
+        <div class="ht-left">
+            <h2>Consumer <br>electronics and <br>gadgets</h2>
+            <button class="btn">Source Now</button>
+        </div>
+        <div class="ht-right">
+            <div class="home-item">
+                <h4>Smart watches</h4>
+                <p>From</p>
+                <p>USD 19</p>
+                <img src="images/h-item9.png" alt="">
+            </div>
+            <div class="home-item">
+                <h4>Cameras</h4>
+                <p>From</p>
+                <p>USD 89</p>
+                <img src="images/h-item10.png" alt="">
+            </div>
+            <div class="home-item">
+                <h4>Headphones</h4>
+                <p>From</p>
+                <p>USD 10</p>
+                <img src="images/h-item11.png" alt="">
+            </div>
+            <div class="home-item">
+                <h4>Smart watches</h4>
+                <p>From</p>
+                <p>USD 90</p>
+                <img src="images/h-item12.png" alt="">
+            </div>
+            <div class="home-item">
+                <h4>Gaming set</h4>
+                <p>From</p>
+                <p>USD 35</p>
+                <img src="images/h-item13.png" alt="">
+            </div>
+            <div class="home-item">
+                <h4>Laptops & PC</h4>
+                <p>From</p>
+                <p>USD 340</p>
+                <img src="images/h-item14.png" alt="">
+            </div>
+            <div class="home-item">
+                <h4>Smartphones</h4>
+                <p>From</p>
+                <p>USD 19</p>
+                <img src="images/h-item15.png" alt="">
+            </div>
+            <div class="home-item">
+                <h4>Electric kattle</h4>
+                <p>From</p>
+                <p>USD 240</p>
+                <img src="images/h-item16.png" alt="">
+            </div>
+        </div>
+    </section>
+
+    <!-- send-request -->
+    <section id="send-request" class="m-p">
+        <div class="req-text">
+            <h2>An easy way to send requests to all suppliers</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt.</p>
+        </div>
+        <form action="" class="req-form">
+            <h3>Send quote to suppliers</h3>
+            <input type="text" id="item-name" placeholder="What item you need?">
+            <textarea name="name" id="item-details" placeholder="Type more details" cols="15" rows="5"></textarea>
+            <div class="req-qty">
+                <input type="text" placeholder="Quantity">
+                <select name="" id="req-sel">
+                    <option value="">Pcs</option>
+                    <option value="">1</option>
+                    <option value="">2</option>
+                    <option value="">3</option>
+                    <option value="">4</option>
+                </select>
+            </div>
+            <button class="btn-group">Send inquiry</button>
+        </form>
+    </section>
+
+    <!-- Recommended -->
+    <section id="recmd">
+        <h2>Recommended items</h2>
+        <div class="recmd-items">
+            <div class="r-item">
+                <img src="images/item17.png" alt="">
+                <h5>$10.30</h5>
+                <p>T-shirts with multiple colors, for men</p>
+            </div>
+            <div class="r-item">
+                <img src="images/item18.png" alt="">
+                <h5>$10.30</h5>
+                <p>Brown winter coat medium size</p>
+            </div>
+            <div class="r-item">
+                <img src="images/item19.png" alt="">
+                <h5>$12.50</h5>
+                <p>Brown winter coat medium size</p>
+            </div>
+            <div class="r-item">
+                <img src="images/item20.png" alt="">
+                <h5>$34.00</h5>
+                <p>Blue wallet for men leather metarfial</p>
+            </div>
+            <div class="r-item">
+                <img src="images/item21.png" alt="">
+                <h5>$99.00</h5>
+                <p>Jeans bag for travel for men</p>
+            </div>
+            <div class="r-item">
+                <img src="images/item22.png" alt="">
+                <h5>$9.99</h5>
+                <p>Jeans shorts for menblue color</p>
+            </div>
+            <div class="r-item">
+                <img src="images/item23.png" alt="">
+                <h5>$8.99</h5>
+                <p>Headset for gaming with mic</p>
+            </div>
+            <div class="r-item">
+                <img src="images/item24.png" alt="">
+                <h5>$10.30</h5>
+                <p>Smartwatch silver color modern</p>
+            </div>
+            <div class="r-item">
+                <img src="images/item25.png" alt="">
+                <h5>$10.30</h5>
+                <p>Blue wallet for men leather metarfial</p>
+            </div>
+            <div class="r-item">
+                <img src="images/item26.png" alt="">
+                <h5>$80.95</h5>
+                <p>Jeans bag for travel for men</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Extra Services -->
+    <section id="extra-services">
+        <h2>Our extra services</h2>
+        <div class="services">
+            <div class="service">
+                <div class="service-img">
+                    <img src="images/service1.png" alt="">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+                <h3>Source from <br>Industry Hubs</h3>
+            </div>
+            <div class="service">
+                <div class="service-img">
+                    <img src="images/service2.png" alt="">
+                    <i class="fa-solid fa-box-archive"></i>
+                </div>
+                <h3>Customize Your <br>Products</h3>
+            </div>
+            <div class="service">
+                <div class="service-img">
+                    <img src="images/service3.png" alt="">
+                    <i class="fa-solid fa-paper-plane"></i>
+                </div>
+                <h3>Fast, reliable shipping <br>by ocean or air</h3>
+            </div>
+            <div class="service">
+                <div class="service-img">
+                    <img src="images/service4.png" alt="">
+                    <i class="fa-solid fa-shield-halved"></i>
+                </div>
+                <h3>Product monitoring <br>and inspection</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Supplier -->
+    <section id="supplier-regions">
+        <h2>Suppliers by region</h2>
+        <div class="regions">
+            <div class="region">
+                <img src="images/flag1.png" alt="">
+                <div class="reg-text">
+                    <h5>Arabic Emirates</h5>
+                    <small>shopname.ae</small>
+                </div>
+            </div>
+            <div class="region">
+                <img src="images/flag3.png" alt="">
+                <div class="reg-text">
+                    <h5>Australia</h5>
+                    <small>shopname.ae</small>
+                </div>
+            </div>
+            <div class="region">
+                <img src="images/flag4.png" alt="">
+                <div class="reg-text">
+                    <h5>United States</h5>
+                    <small>shopname.ae</small>
+                </div>
+            </div>
+            <div class="region">
+                <img src="images/flag5.png" alt="">
+                <div class="reg-text">
+                    <h5>Russia</h5>
+                    <small>shopname.ru</small>
+                </div>
+            </div>
+            <div class="region">
+                <img src="images/flag6.png" alt="">
+                <div class="reg-text">
+                    <h5>Italy</h5>
+                    <small>shopname.it</small>
+                </div>
+            </div>
+            <div class="region">
+                <img src="images/flag7.png" alt="">
+                <div class="reg-text">
+                    <h5>Denmark</h5>
+                    <small>denmark.com.dk</small>
+                </div>
+            </div>
+            <div class="region">
+                <img src="images/flag8.png" alt="">
+                <div class="reg-text">
+                    <h5>France</h5>
+                    <small>shopname.com.fr</small>
+                </div>
+            </div>
+            <div class="region">
+                <img src="images/flag9.png" alt="">
+                <div class="reg-text">
+                    <h5>Arabic Emirates</h5>
+                    <small>shopname.ae</small>
+                </div>
+            </div>
+            <div class="region">
+                <img src="images/flag10.png" alt="">
+                <div class="reg-text">
+                    <h5>China</h5>
+                    <small>shopname.ae</small>
+                </div>
+            </div>
+            <div class="region">
+                <img src="images/flag11.png" alt="">
+                <div class="reg-text">
+                    <h5>Great Britain</h5>
+                    <small>shopname.co.uk</small>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section id="newsletter">
+        <h3>Subscribe on our newsletter</h3>
+        <h4>Get daily news on upcoming offers from many suppliers all over the world</h4>
+        <form action="">
+            <div class="input-wrapper">
+            <i class="fa-solid fa-envelope"></i>
+            <input type="text" name="email" placeholder="Email">
+            </div>
+            <button class="btn-group">Subscribe</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <!-- column 1 -->
+            <div class="logo-col column">
+                <img src="logo-colored.png" alt="">
+                <p>Best information about the company <br>gies here but now lorem ipsum is</p>
+                <div class="social-icons">
+                    <i class="fa-brands fa-facebook-f"></i>
+                    <i class="fa-brands fa-twitter"></i>
+                    <i class="fa-brands fa-linkedin-in"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-youtube"></i>
+                </div>
+            </div>
+
+            <!-- column 2 -->
+            <div class="about-col column">
+                <h3>About</h3>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Find Store</a></li>
+                <li><a href="#">Categories</a></li>
+                <li><a href="#">Blogs</a></li>
+            </div>
+
+            <!-- column 3 -->
+            <div class="patnership-col column">
+                <h3>Patnership</h3>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Find Store</a></li>
+                <li><a href="#">Categories</a></li>
+                <li><a href="#">Blogs</a></li>
+            </div>
+
+            <!-- column 4 -->
+            <div class="info-col column">
+                <h3>Information</h3>
+                <li><a href="#">Help Center</a></li>
+                <li><a href="#">Money Refund</a></li>
+                <li><a href="#">Shipping</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </div>
+
+            <!-- column 4 -->
+            <div class="user-col column">
+                <h3>For Users</h3>
+                <li><a href="#">Login</a></li>
+                <li><a href="#">Register</a></li>
+                <li><a href="#">Settings</a></li>
+                <li><a href="#">My Orders</a></li>
+            </div>
+
+            <!-- column 5 -->
+            <div class="get-col column">
+                <h3>Get App</h3>
+                <img src="images/app-store.png" alt="">
+                <img src="images/google-play.png" alt="">
+            </div>
+        </div>
+
+        <div class="copyright">
+            <p>© 2023 Ecommerce.</p>
+            <div class="nation-content">
+                <img src="images/eng-flag.png" alt="">
+                <h4>English</h4>
+                <i class="fa-solid fa-angle-up"></i>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
